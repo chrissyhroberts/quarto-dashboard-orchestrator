@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.2 — 2026-12-14
+
+Documentation and compatibility clarification release.
+
+- Added a top-level compatibility matrix for Quarto projects
+- Clarified that the orchestrator supports R and other Quarto execution engines
+- Documented orchestrator-managed and project-managed acquisition paths
+- Clarified KoboToolbox, ODK Central, and REDCap connector responsibilities
+- Distinguished generic orchestration from XLSForm-specific semantics
+
 ## 1.0.1 — 2026-09-17
 
 Documentation clarification release.
